@@ -57,3 +57,7 @@ form button {
   background: #fff;
   cursor: pointer;
 }
+.animate__backInDown {
+  animation-duration: 3s;
+  animation-delay: 0.8s;
+}
