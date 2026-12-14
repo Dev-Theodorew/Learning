@@ -3,22 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-  />
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
   </head>
+  <!-- animate__backInDown -->
   <body>
-    <form action="" class="animate__animated animate__backInDown">
+    <form action="" class="animate__animated">
       <h1>Log In</h1>
       <label for="Username">Username</label>
       <input type="text" name="" id="Username" />
       <label for="Password">Password</label>
       <input type="password" name="" id="Password" />
-      <button type="submit">Click On</button>
+      <div class="suggetion">
+        <div class="remmeber-box">
+          <input type="checkbox" form="" id="Remmeber" />
+          <label for="Remmeber">Remmeber Me</label>
+        </div>
+        <a class="Forgot" href=""> Forgot Password</a>
+      </div>
+      <button type="submit">Send</button>
+      <a class="Sign-up" href="">Haven't had account? <span>Sign Up</span></a>
     </form>
   </body>
 </html>
