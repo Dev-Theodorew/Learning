@@ -20,6 +20,7 @@ form {
   width: 400px;
   height: 450px;
   padding: 0px 20px;
+  background: #efefef;
 }
 form h1 {
   text-align: center;
@@ -53,5 +54,6 @@ form button {
   border: none;
   color: #333;
   font-weight: 500;
-  background: #efefef;
+  background: #fff;
+  cursor: pointer;
 }
