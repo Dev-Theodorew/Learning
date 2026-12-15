@@ -1,19 +1,17 @@
-name: Dashboard CI
+name: My First CI
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
-  check:
+  first-job:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      - name: Welcome
+        run: echo "Hello from GitHub Actions!"
 
-      - name: Check repository
-        run: echo "Dashboard CI is running!"
-
-      - name: List project files
-        run: ls -la
+      - name: Show current directory
+        run: pwd
