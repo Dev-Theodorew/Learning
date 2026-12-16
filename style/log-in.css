@@ -1,0 +1,101 @@
+* {
+  padding-inline: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+body {
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Fixed issue #4 */
+
+/* Log In stylis */
+form {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  width: 400px;
+  min-height: 450px;
+  padding: 0px 20px;
+  background: #efefef;
+}
+form h1 {
+  text-align: center;
+  margin: 30px;
+  font-size: 40px;
+  font-weight: 400;
+}
+label {
+  margin: 10px 3px;
+  display: block;
+  cursor: pointer;
+}
+form #Username,
+#Password {
+  display: block;
+  width: 100%;
+  height: 40px;
+  outline: none;
+  border: 1px solid rgb(196, 189, 189);
+  /* text-align: center; */
+  margin-bottom: 40px;
+  font-size: 16px;
+  border-radius: 5px;
+  padding-left: 20px;
+}
+form #Password {
+  margin-bottom: 20px;
+}
+
+form button {
+  width: 100%;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 2px;
+  border: none;
+  color: #333;
+  font-weight: 500;
+  background-color: #fff;
+  cursor: pointer;
+  margin-top: 15px;
+  transition:
+    background-color 0.4s ease-in,
+    color 0.3s linear,
+    border-radius 0.3s linear;
+}
+form button:hover {
+  background-color: #36b947;
+  color: #fff;
+  border-radius: 5px;
+}
+.animate__backInDown {
+  animation-duration: 3s;
+  animation-delay: 0.8s;
+}
+.suggetion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.suggetion label {
+  display: inline-block;
+}
+.Sign-up {
+  display: block;
+  margin-top: 20px;
+  text-decoration: none;
+}
+.Sign-up span {
+  margin-left: 5px;
+  text-decoration: none;
+  transition: text-decoration 0.3s linear;
+}
+.Sign-up span:hover {
+  text-decoration: underline;
+}
+
+/* Sign Up styles */
