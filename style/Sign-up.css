@@ -74,25 +74,12 @@ form button:hover {
 span.other-way {
   display: block;
   text-align: center;
-  border-top: 1px solid red;
-  border-bottom: 1px solid red;
+  /* border-top: 1px solid red;
+  border-bottom: 1px solid red; */
   padding: 10px;
   margin: 10px;
 }
-/* span.other-way::before{
-  content: "";
-  display: inline-block;
-  width: 50%;
-  height: 1px;
-  background: #000;
-}
-span.other-way::after{
-  content: "";
-  display: inline-block;
-  width: 50%;
-  height: 1px;
-  background: #000;
-} */
+
 div.other-way {
   display: flex;
   justify-content: space-between;
@@ -101,7 +88,20 @@ div.other-way {
 }
 div.other-way .way {
   padding: 10px 20px;
-  border: 1.5px solid rgb(6, 169, 219);
+  border-width: 1.5px !important;
   border-radius: 10px;
   cursor: pointer;
+  transition:
+    background-color 0.4s ease-in-out,
+    color 0.3s linear,
+    border-radius 0.3s linear;
+}
+div.other-way .way:hover {
+  background-color: #007bff !important ;
+  color: white;
+}
+.link-to-log {
+  position: relative;
+  bottom: 60px;
+  left: 40%;
 }
